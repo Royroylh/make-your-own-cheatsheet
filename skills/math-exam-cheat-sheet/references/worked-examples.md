@@ -46,7 +46,7 @@ $$
 
 $$
 f_Y(y)=\frac{1}{c}f_S\left(\frac{y}{c}\right)
-=\frac{(\lambda/c)^k}{\Gamma(k)}\,y^{k-1}e^{-(\lambda/c)y},
+=\frac{(\lambda/c)^k}{\Gamma(k)}\cdot y^{k-1}e^{-(\lambda/c)y},
 \qquad y>0.
 $$
 
@@ -71,7 +71,7 @@ Use the course's upper-tail convention $\Pr(F_{4n,4m}>f(p))=p$. A smaller upper-
 
 $$
 \left[
-\frac{\bar Y}{\bar X}\,f\left(1-\frac{\alpha}{2}\right),\quad
-\frac{\bar Y}{\bar X}\,f\left(\frac{\alpha}{2}\right)
+\frac{\bar Y}{\bar X}\cdot f\left(1-\frac{\alpha}{2}\right),\quad
+\frac{\bar Y}{\bar X}\cdot f\left(\frac{\alpha}{2}\right)
 \right].
 $$
