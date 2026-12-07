@@ -1,73 +1,77 @@
-# 分步例题示范
+# Worked examples
 
-这些片段示范同一条取舍原则：保留学生读懂下一步所需的信息。
+Use these examples to judge how much detail to give a step. Choose problems for the actual sheet from the student's course.
 
-## 同一句话可以怎样呈现
+## Choose a representation that answers the question
 
-- **符号接上含义。** 题目说两个整数 “have the same remainder modulo $n$”，纸面可写成 $a\equiv b\pmod n \Rightarrow n\mid(a-b)$，旁注「余数相同，相减后整除」。同一个事实在整除证明里可直接成为下一行。
-- **用一道小算式分清单位。** 100 个字符用 224 bits 编码，纸面写作「224 bits ÷ 100 characters = 2.24 bits/character」。如果题目只求平均值，这一行已经能解释答案。若问每个字符怎样编码，则给一棵标好边的树，在其中一条路径上示范读码。
-- **给图加上能读出结论的标签。** 当题目让人从多个分支选择时，在节点上标谁做决定，用边标选择，终点旁直接写其含义；需要回推时再标出回推方向。若另一题只问一个已知分数代表什么，在分数旁写一句判定即可。
+- **Connect words to notation.** For “two integers have the same remainder modulo $n$,” write $a\equiv b\pmod n \Rightarrow n\mid(a-b)$. In a divisibility proof, that implication gives the student their next line.
+- **Make the units visible.** If 100 characters use 224 bits, the average code length is **224 bits ÷ 100 characters = 2.24 bits per character**. If the question asks how to obtain the code for a character, draw the tree, label the edges, and trace a path from the root to its leaf.
+- **Show who chooses.** In a game tree, label decision nodes with the player to move, edges with moves, and leaves with outcomes. Add the direction of evaluation when students must work backward. If the question only asks what a given score means, put that interpretation beside the score.
 
-## 计算机系统中的状态追踪
+## Trace a change of state in a computer system
 
-自拟例：缓存初始为空，容量为三页，访问顺序为 A、B、C、A、D、B。题目问 FIFO 与 LRU 第一次会选掉不同的哪一页，以及这会怎样影响最后一次访问。先标出队列方向，左端为下一次淘汰的页。
+**Question.** A cache starts empty, holds three pages, and receives the requests A, B, C, A, D, B. When do first-in, first-out (FIFO) and least recently used (LRU) first evict different pages? How does this affect the final request?
 
-| 已处理的访问 | FIFO（按装入先后） | LRU（按上次使用先后） |
-|---|---|---|
-| A、B、C | A B C | A B C |
-| 再访问 A | A B C，命中 | B C A，A 刚被使用 |
-| 访问 D | B C D，淘汰 A | C A D，淘汰 B |
-| 再访问 B | B C D，命中 | A D B，缺页并淘汰 C |
+**Answer.** Read each row from left to right. The leftmost page is next for eviction. FIFO orders pages by arrival time. LRU orders them by time of last access, with the least recently used first.
 
-这道题最值得保留「再访问 A」一行。两边都命中，却只有 LRU 更新了顺序，后面不同的结果由此产生。相同的写法也可用于程序变量、协议状态和其他替换策略。
+| Requests processed | FIFO state and result | LRU state and result |
+| --- | --- | --- |
+| A, B, C | A B C | A B C |
+| A again | A B C. Hit. | B C A. Hit. A moves to the right. |
+| D | B C D. Evict A. | C A D. Evict B. |
+| B again | B C D. Hit. | A D B. Miss. Evict C. |
 
-## 统计推导 · Gamma 转卡方，再构造 F 区间
+Keep the second request for A in the trace. Both methods record a hit, but only LRU moves A. That change determines which page leaves when D arrives and whether the final B is a hit.
 
-备稿来源为 AMA3640 Assignment 3 第 4 题。
+## Statistical inference with Gamma, chi-square, and F distributions
 
-**什么时候用？** 题干同时给出 **two independent samples**、Gamma 的已知形状，以及两个率参数之比的置信区间。目标是构造一个含参数比且分布已知的量。两个独立卡方变量各除以自由度后相除服从 $F$ 分布，因此先把每组样本和写成卡方。
+Course example adapted from AMA3640 Assignment 3, Question 4.
 
-**例题。** 两组分别由 $n$ 个和 $m$ 个独立同分布观测组成，两组相互独立。每个观测的 Gamma 形状均为 $2$，两组的率分别为 $\theta_X,\theta_Y$。求 $\theta_X\bar X/(\theta_Y\bar Y)$ 的分布和 $\theta_X/\theta_Y$ 的置信区间。
+**When to use this method.** Look for two independent samples, Gamma populations with known shapes, and a question about the ratio of their rates. The ratio of independent chi-square variables, each divided by its own degrees of freedom, has an F distribution. Start by turning each sample sum into a chi-square variable.
 
-**① 先写手上有什么。** 同组独立 Gamma 变量具有相同的率，求和时形状相加，率保持不变。
+**Question.** Two independent samples contain $n$ and $m$ independent, identically distributed observations, respectively. Each observation has Gamma shape $2$. The first population has rate $\theta_X$ and the second has rate $\theta_Y$. Find the distribution of $\theta_X\bar X/(\theta_Y\bar Y)$ and a confidence interval for $\theta_X/\theta_Y$.
 
-$$
-S_X=\sum_{i=1}^{n}X_i=n\bar X
-\sim\operatorname{Gamma}(2n,\mathrm{rate}=\theta_X).
-$$
+**Answer**
 
-**② 把目标分布写出来。** 自由度为 $\nu$ 的卡方可以写成 $\operatorname{Gamma}(\nu/2,\mathrm{rate}=1/2)$。现在有形状 $2n$、率 $\theta_X$。要认出卡方，先把率调到 $\tfrac12$，再对照形状读出自由度。
+1. **Write the distribution of the sum.** Within each sample the observations are independent with a common rate, so their Gamma shapes add and their rate stays the same. For the first sample,
 
-**③ 用乘常数的变换选乘数。** 若 $S\sim\operatorname{Gamma}(k,\mathrm{rate}=\lambda)$ 且 $Y=cS$，其中 $c>0$，反解得 $s=y/c$。代入密度，
+   $$
+   S_X=\sum_{i=1}^{n}X_i=n\bar X
+   \sim\mathrm{Gamma}(2n,\mathrm{rate}=\theta_X).
+   $$
 
-$$
-f_Y(y)=\frac{1}{c}f_S\!\left(\frac{y}{c}\right)
-=\frac{(\lambda/c)^k}{\Gamma(k)}\,y^{k-1}e^{-(\lambda/c)y},
-\qquad y>0.
-$$
+2. **Identify the target.** A chi-square distribution with $\nu$ degrees of freedom is $\mathrm{Gamma}(\nu/2,\mathrm{rate}=1/2)$. Our sum has shape $2n$ and rate $\theta_X$. Choose a multiplier that changes its rate to $1/2$, then match the shapes.
 
-$y$ 的幂次仍是 $k-1$，所以形状仍是 $k$；从指数项读出新率 $\lambda/c$。本题要使 $\theta_X/c=\tfrac12$，因此取 $c=2\theta_X$。若题中给的是尺度 $b$，先用 $\lambda=1/b$ 换成率，乘数相应为 $2/b$。
+3. **Find the multiplier.** Suppose $S\sim\mathrm{Gamma}(k,\mathrm{rate}=\lambda)$ and $Y=cS$ for $c>0$. Substituting $s=y/c$ into the density gives
 
-**④ 用形状读自由度。** 解 $\nu/2=2n$，得到 $\nu=4n$。于是
+   $$
+   f_Y(y)=\frac{1}{c}f_S\left(\frac{y}{c}\right)
+   =\frac{(\lambda/c)^k}{\Gamma(k)}\,y^{k-1}e^{-(\lambda/c)y},
+   \qquad y>0.
+   $$
 
-$$
-U=2\theta_X S_X\sim\chi^2_{4n},\qquad
-V=2\theta_Y(m\bar Y)\sim\chi^2_{4m}.
-$$
+   The power of $y$ gives the same shape $k$. The exponent gives the new rate $\lambda/c$. For the first sample, solve $\theta_X/c=1/2$ to get $c=2\theta_X$. If the problem gives a scale $b$, substitute $\lambda=1/b$ first. The multiplier is then $2/b$.
 
-**⑤ 构造比值，反解区间。** 两组独立，故 $U,V$ 独立。将各自的自由度放在对应分母上，
+4. **Read off the degrees of freedom.** Matching shapes gives $\nu/2=2n$, so $\nu=4n$. Applying the same reasoning to the second sample gives
 
-$$
-W=\frac{U/(4n)}{V/(4m)}
-=\frac{\theta_X}{\theta_Y}\frac{\bar X}{\bar Y}
-\sim F_{4n,4m}.
-$$
+   $$
+   U=2\theta_X S_X\sim\chi^2_{4n},\qquad
+   V=2\theta_Y(m\bar Y)\sim\chi^2_{4m}.
+   $$
 
-沿用上尾记号 $f(p)$，定义为 $\Pr(F_{4n,4m}>f(p))=p$。上尾概率越小，临界值越大，故等尾区间的左端取 $f(1-\alpha/2)$。把 $W$ 夹在两个临界值之间，三边同乘正数 $\bar Y/\bar X$，得到率参数比的 $1-\alpha$ 置信区间
+5. **Form the ratio and solve for the parameter.** The samples are independent, so $U$ and $V$ are independent. Divide each by its own degrees of freedom.
 
-$$
-\left[
-\frac{\bar Y}{\bar X}\,f\!\left(1-\frac{\alpha}{2}\right),\quad
-\frac{\bar Y}{\bar X}\,f\!\left(\frac{\alpha}{2}\right)
-\right].
-$$
+   $$
+   W=\frac{U/(4n)}{V/(4m)}
+   =\frac{\theta_X}{\theta_Y}\frac{\bar X}{\bar Y}
+   \sim F_{4n,4m}.
+   $$
+
+   Use the course's upper-tail convention $\Pr(F_{4n,4m}>f(p))=p$. A smaller upper-tail probability gives a larger critical value, so the lower endpoint for $W$ uses $f(1-\alpha/2)$. Place $W$ between the two critical values and multiply through by the positive ratio $\bar Y/\bar X$. The resulting equal-tailed confidence interval for $\theta_X/\theta_Y$ has confidence level $1-\alpha$.
+
+   $$
+   \left[
+   \frac{\bar Y}{\bar X}\,f\left(1-\frac{\alpha}{2}\right),\quad
+   \frac{\bar Y}{\bar X}\,f\left(\frac{\alpha}{2}\right)
+   \right].
+   $$

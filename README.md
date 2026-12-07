@@ -12,7 +12,7 @@ An AI agent skill for turning lecture notes, past papers, and marked assignments
 
 > Use `skills/math-exam-cheat-sheet/SKILL.md` to prepare my discrete mathematics reference sheet. We can bring two double-sided A4 sheets. Use landscape pages and write in English. Start by checking my files against the exam scope. I struggle with graph algorithms, so use a past-paper question to show how the graph changes after each step.
 
-The skill instructions and guides are written in Chinese. You can request the finished sheet in English, Chinese, or another language.
+The skill instructions and guides are written in English. You can request the finished sheet in English, Chinese, or another language.
 
 ## What to expect
 

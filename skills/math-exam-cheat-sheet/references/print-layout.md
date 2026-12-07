@@ -1,12 +1,14 @@
-# 印刷排版与逐页检查
+# Print layout and final checks
 
-## 排版
+## Page design
 
-- 默认 A4 可打印 PDF，具体尺寸与面数按用户要求。总标题紧凑、尽量单行，字号略大于知识点小标题。相邻知识点之间用短细横线和少量留白分开。以浅色底纹和左侧色条标出关键条件、易错点或结论，正文和注释用正体，重点可加粗或用深色字。
-- 代码块采用适合纸张的 IDE 排版：等宽字体、真实缩进、克制的语法配色、清楚的条件分支和返回位置。说明要引用具体行才加行号。小输入的运行轨迹尽量紧邻代码。检查列宽和换行，尤其是循环体、条件体的起止。
-- 用图呈现空间关系、状态改变或分支选择。用表呈现逐轮更新、映射和并列条件。图上直接标起点、变化处及答案对应的位置；强调色在灰度下也要能用字重、线型或边框辨认。给反复需要补字或画箭头的难点留一点局部余量。
+- Use a printable A4 PDF by default. Apply the confirmed exam rules and the user's requested size, orientation, and number of sides. Keep the main title on one line when possible and only slightly larger than topic headings. Separate topics with thin rules and a little white space.
+- Mark key conditions, common mistakes, and conclusions with light shading and a colored left border. Keep prose and annotations upright. Use bold or a dark accent for emphasis. Make each color distinction legible in grayscale through weight, line style, or a border.
+- Format code like a printed IDE excerpt. Use a monospaced font, real indentation, restrained syntax highlighting, and clear branch and return positions. Include line numbers when the explanation refers to them. Place a short input trace beside the code and check where long lines wrap inside loops and branches.
+- Use diagrams for spatial relationships, state changes, and branching choices. Use tables for round-by-round updates, mappings, and conditions being compared. Label the starting point, the change, and the answer directly on the figure. Leave a little writing space beside a difficult step if the student's earlier version needed handwritten arrows or notes there.
 
-## 交付前
+## Before delivery
 
-- 将导出文件的纸张、方向与实际面数对照本场限制。例如两张双面纸对应四个印刷面。
-- 导出后按实际打印尺寸逐页查看。核对图文记号、数字和单位、公式结构、缩进、分栏与跨页断点。拿一道代表题按纸面信息重走一遍。遮住长段落，只看题干、公式、图和短注，能否找到第一步、看懂最难的一步并读出答案？若需要来回对照，优先把标签移到图上、补一行算式，或加一句中文释义。
+1. Check the exported paper size, orientation, and number of sides against the exam limit. Two double-sided sheets provide four printable sides.
+2. Inspect every page at physical print size. Check that notation agrees across figures and text. Verify numbers, units, fractions, indentation, column breaks, and page breaks.
+3. Work through a representative question using the sheet. Cover the longer prose and try again using the question, formulas, diagrams, and short notes. Can you find the first step, follow the difficult transition, and read off the answer? If a step is hard to follow, move its label onto the figure, add a line of arithmetic, or supply a brief gloss in the student's preferred language.

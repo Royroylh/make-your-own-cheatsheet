@@ -1,55 +1,55 @@
 ---
 name: math-exam-cheat-sheet
-description: 制作或修订数学、统计与计算机学科的考试速查表（cheat sheet / reference sheet）。先核对本场考试的范围、携带规则与资料缺口，再依据题型用公式、图表、伪代码和短注制作可打印的参考页，也可结合学生批注修订。
+description: Create or revise a printable mathematics, statistics, or computer science exam reference sheet. Check the exam rules and source coverage, then choose formulas, diagrams, pseudocode, and worked examples based on the questions students need to answer. Use student annotations to improve an existing cheat sheet.
 ---
 
-# 数学与计算机考试速查表
+# Math and Computer Science Exam Reference Sheets
 
-从题干出发，让学生能找到对应的方法，写出第一步，并完成容易卡住的那一步。范围、语言、术语、纸张、页数和方向遵循本次考试与用户要求。保留原题使用的变量和技术词。英文授课时，默认题干、术语、变量、答案和关键步骤用英文。英文解释较长或抽象时，可在对应符号或图旁加一句简短中文辅助理解。中文只补读者需要的那层意思。用户指定全英文、中文或其他语言时遵循该要求。
+Start from the exam question. A student using the sheet should be able to recognize the method, write the first line of a solution, and work through the step where they usually get stuck. Preserve course terminology and notation. For an English-medium course, use English for questions, answers, and working. When useful, add a short Chinese gloss beside a difficult expression. Honor an explicit language preference, including English only.
 
-## 新考试先确认范围与携带规则
+## Start a new exam
 
-1. 先读当前对话里能看到的考试通知、附件，以及用户指定且可读的课程文件。逐项比对本场考试范围与材料正文。说明已覆盖什么、哪项只见到标题、还缺哪份讲义；文件名或编号仅作线索。
-2. 在第一轮列出已确认的信息，用可选填写的短清单询问余下项目。包括考试范围与排除项、开闭卷与自备资料规则、纸张大小与张数／面数／手写或打印、题型重点与个人难点、例题／past paper／tutorial／作业／期中及解答、横向或纵向与语言偏好。清单措辞、覆盖表和回复示例见[考试准备与资料核对](references/exam-intake.md)。
-3. 制作入场版前核实许可。明确禁止时告诉用户「本次考试不允许携带自制 cheat sheet」。用户仍想做复习版时标明「仅供考前复习」。若许可未知，先确认规则或复习用途。闭卷考试也可能允许一张参考页，以本场具体规定为准。
-4. 范围未知先请用户提供范围。范围内缺授课内容时，点名缺项，请用户下载并上传或提供等效材料，等补齐并重新检查后再开始撰写和排版。覆盖充分、用途和必要规则明确且用户已要求制作，即可开始。可选练习或偏好留空仍可继续。同一场考试沿用已答信息，局部修订只核实受影响的部分。
+1. Read the exam notice, visible attachments, and accessible course files identified by the user. Compare each topic in scope with the contents of readable materials. Report which topics have teaching material, which appear only as headings, and which are missing. File names and lecture numbers are clues.
+2. State what is already confirmed. Offer one short checklist for the remaining information. Ask about scope and exclusions, open- or closed-book format, permission to bring a personal sheet, paper size, number of sheets and usable sides, and printing or handwriting rules. Invite the student to share priorities, difficult topics, practice materials, orientation, and language. They can answer selectively. See the [exam intake guide](references/exam-intake.md).
+3. Check permission before preparing an exam-room copy. A closed-book exam may allow a reference sheet. If personal sheets are prohibited, tell the student directly. If they choose a revision copy, mark it **For pre-exam study only**. If permission is unknown, ask for the rule or confirm a study-only purpose.
+4. If the scope is unknown, ask for it. When teaching material for an in-scope topic is missing, name the gap and request the lecture or equivalent notes. Wait for the upload, then check it before drafting or laying out the sheet. When the student has requested production and scope, coverage, purpose, and necessary rules are clear, begin. Optional practice and undecided style preferences can remain open. For a revision, reuse established answers and check only what the change affects.
 
-## 选考点与分配版面
+## Choose topics and allocate space
 
-1. 浏览用户指定的考试通知、复习提纲、讲义、tutorial、作业及解答、期中、往年卷和考场提供的公式表。查看扫描页及图中题目。用具体的提问方式、给分步骤和跨资料重复出现的解法判断考试要求。来源映射留在备稿，印刷面默认省去讲义编号、文件名、来源页码和逐题出处；按要求引用时再列出。
-2. 在每个考点旁记下考生要交付什么，例如判断并给反例、构造一个证明、计算并标单位、写代码、画结构或逐轮追踪。把学生的追问和批注对应到这些动作。考过多次且学生容易卡住的步骤值得完整示范；熟悉的常考公式可以只占一行。单凭荧光位置或批注数量无法判断出题概率。
-3. 选能说明解法的课程原题，保留决定答案的条件。相同套路合并；如果改动量词、边界、数据表示或对手的一次选择会改变结论，可紧跟一个最小变式。自拟或改编的数字应可核算。例题分面时，遵循前面总结的考点顺序。
-4. 只把已确认的考试规定写成限制。用户要求先看资料或分批提交笔记时，按约定的阶段交付。若只提供了部分题页或有影响判断的字迹无法辨认，在回复中说明局限。
+1. Review the exam notice, revision outline, lectures, tutorials, assignments and solutions, midterms, past papers, and any formula sheet supplied in the exam. Read questions embedded in diagrams and scans. Compare question wording, marking steps, and methods that recur across sources. Track sources in working notes. Print lecture numbers, filenames, page references, or question credits only when requested.
+2. For each topic, identify what an answer must contain. The student may need to give a counterexample, prove a claim, compute a quantity with units, write code, draw a structure, or trace an algorithm. Connect their questions and annotations to those tasks. Give a recurring difficult step room for a worked example. A familiar formula may fit on a single line. Use instructor guidance and assessed questions to judge exam emphasis.
+3. Choose representative course problems and retain the conditions that determine each answer. Combine questions solved by the same method. Include a small variation when changing a quantifier, boundary, representation, or opponent's choice changes the conclusion. Check any numbers you adapt or invent. If worked examples occupy separate pages, use the same topic order as the summary.
+4. Apply confirmed exam rules. Respect staged requests such as reviewing materials first or waiting for annotated pages. Identify missing question pages or unreadable notes if they limit a conclusion.
 
-## 首次制作就选读得懂的表达
+## Choose the explanation
 
-拿到普通讲义和题目就执行下面的选择。先想「学生读完这一块，下一笔要写什么、算什么或画什么？」用能让他完成这一步的最简表达，把必要的理由放在它旁边。即使没有手写样本，也按这个标准制作。对同一个知识点，题目所求不同，适合的表达可以不同。
+Ask what the student must write, calculate, or draw next. Show the reason for that action beside the step. Use this approach from the first draft, even without an annotated sample.
 
-| 学生需要看清什么 | 印刷面上放什么 |
-|---|---|
-| 一个量指什么、条件如何变成可算的式子 | 就地写「符号 = 含义（单位）」、等式或不等式。用一行代入连接公式和结果，在改变方向或引入新假设的那一步旁写明原因。 |
-| 谁与谁相连、哪条路可走、对象分几层或由谁选择 | 画足以完成题目的小图，把方向、层号和选择直接标在对象旁。若两种方法容易混，用同一输入并排展示差别。 |
-| 某一步究竟改变了什么 | 用前后两幅同样布局的小图或短表，仅强调本步变化。给定顺序、累计量、并列处理和停止条件按题意写在实际用到的那一轮。 |
-| 怎样从条件写成答案或代码 | 选择显式分支、伪代码、证明骨架或带理由的短步骤；配一个小输入或边界情况走过难点。 |
-| 英文术语认得，长句却难以马上读懂 | 保留考卷用词，紧贴它放公式、图示或几个中文词。例如在 “same remainder modulo n” 旁写「同余 ⇒ 差是 n 的倍数」。能直接看懂的英文照常使用。 |
+| What the student needs to see | What to put on the sheet |
+| --- | --- |
+| What a quantity means or how a condition becomes a calculation | Define the symbol and units where they appear. Show the substitution. Give the reason where an inequality reverses or a new assumption enters. |
+| Which objects connect, which path is available, or who makes a choice | Draw a small diagram with directions, levels, and decisions labeled on it. Use the same input when comparing methods. |
+| What changes during one round | Use two diagrams with the same layout or a short trace table. Highlight the change. Give ordering, tie-breaking, running totals, and stopping conditions at the steps that use them. |
+| How to turn a condition into a proof or program | Give explicit branches, pseudocode, a proof outline, or steps with reasons. Walk a small input or a boundary case through the difficult transition. |
+| How to interpret a long sentence in the exam language | Keep the exam term and place a formula, picture, or brief gloss beside it. For example, connect “same remainder modulo n” to “n divides the difference.” |
 
-题目只考识别时，一句释义就够。需要解释或证明时，写清决定下一行的理由；题目要求完整运行过程时，要能顺序复现。避免让学生同时读一段长文再去图里寻找同一信息。
+A recognition question may need one definition. A proof needs the reason for the next line. A requested trace should be complete enough to reproduce in order.
 
-**收到个人笔记时。** 逐页对照原稿，扫描件看渲染页。整排标亮的标题通常是在帮助定位；圈出的量词、阈值、单位或更新语句，常提示真正影响解答的位置。手写箭头提示缺了一个推理连接，简图提示对象关系或先后顺序。把这些线索与学生自己的解释、题目和课件一起核对，再决定如何改写。只将适用于其他课程的表达偏好写回技能，具体题目留在对应课程。
+**When the student supplies annotations**, compare marked pages with the original. View scans as pages so sketches and arrows are visible. Highlighted headings may help with navigation. A circled quantifier, threshold, unit, or update often identifies a decision. An arrow between two lines may identify missing reasoning. Confirm the interpretation against the student's explanation and course materials. Keep course-specific problems with the course and carry transferable presentation preferences into future sheets.
 
-## 把考点写成能照着做的例题
+## Write worked examples
 
-小标题用知识点名称。先给解题所需的概念和条件，再标明 **Question / Answer** 或题目语言的对应词。每步只推进一个动作，编号纵向对齐，续行对齐正文。
+Use topic names as headings. Introduce the concept and conditions needed for the question. Label **Question** and **Answer**, or use their equivalents in the selected language. Give each numbered step one action. Align the numbers and indent continuation lines to the start of the step text.
 
-- **公式、变换与统计推断。** 先标所求量和符号约定，再从已知式走到目标式。概率用哪个尾部、Gamma 采用率还是尺度、平均值除以哪个总量，都写在实际代入处。分数、幂、根号和求和限用数学排版。碰到同一结果有两种算法，可用同一小例子说明两种算法分别在数什么。
-- **定理、证明与边界。** 从结论倒推需要的条件。求极值时既给界也给达到该界的构造；反驳全称命题时给满足前提的反例；归纳或构造证明写出假设究竟用在哪一步。必要条件、充分条件、对所有输入成立和对一个输入成立要能在纸面上直接区分。
-- **代码、数据结构与算法。** 给已知输入、预期输出和关键状态。用可在答卷上复现的伪代码表达初始化、选择、更新、终止和返回。元组比较、并列取舍、递归返回等易被一行语法省去的动作，可加显式分支或一行追踪。复杂度连回循环次数、递归深度、所用数据结构及成本假设。
-- **系统、表示与执行机制。** 先明确实体、状态或数据在哪里，以及什么事件会改变它们。问输出或执行顺序，用一个小输入并排列出事件、状态变化、可见结果；问结构、连通性或多个参与者的交互，用小图标出方向和角色；问两种机制的选择，给一个会导致答案不同的条件。表头注明时间、空间、个数或速率等单位。
+- **Formulas and statistical inference.** Identify the target and notation. Give the tail convention, rate or scale parameterization, and denominator of an average where each is used. Typeset fractions, powers, radicals, and summation limits clearly. When two calculations produce the same result, use the same input to show what each counts.
+- **Theorems, proofs, and bounds.** Work backward from the claim to the conditions needed. For an extremum, prove the bound and exhibit a case that attains it. To refute a universal statement, give a counterexample satisfying the hypotheses. Show where the induction hypothesis or construction enters the proof. Make quantifiers and necessary or sufficient conditions explicit.
+- **Code, data structures, and algorithms.** Give the input, expected output, and state to track. Use pseudocode for initialization, choice, update, termination, and return. Expand tie-breaking, tuple comparison, and recursive returns when those operations hide an important decision. Derive running time from iteration counts, recursion depth, data structures, and stated cost assumptions.
+- **Systems and execution.** Identify the entities, where state lives, and which event changes it. Show events, states, and visible results side by side for a small input. Draw directions and roles for interactions. Compare mechanisms on a case where the choice affects the answer. Put units in table headers.
 
-需要参照成品表达时，查看[表达方式与分步推导示例](references/worked-examples.md)。其中的内容用来校准说明的详略，选题取自当前课程。
+Use the [worked examples](references/worked-examples.md) to judge how much explanation a step needs. Choose the actual problems from the student's course.
 
-## 排版与交付
+## Lay out and check the sheet
 
-总标题紧凑，小标题使用考点名称，主题间用细横线分隔。关键条件和结论用浅底纹配左侧色条，文字用正体，重点可加粗。例题标明 **Question / Answer**，步骤编号与续行对齐。关系画图，状态变化用同一输入逐步追踪；代码用等宽字体、真实缩进和适合打印的 IDE 式配色。
+Keep the main title compact. Separate topics with thin rules. Mark key conditions or conclusions with light shading and a left border. Use upright prose, bold emphasis, and monospaced code with real indentation and restrained syntax colors. Place diagrams and traces beside the steps they explain.
 
-在开始排版和导出前，参照[印刷排版与逐页检查](references/print-layout.md)。实际核对面数、纸张、方向、图文与公式是否可读，并用一道题从头走到答案。在只能聊天的环境中，可按以上标准给出用户能复制的排版稿，说明实际交付的格式。
+Consult the [print layout guide](references/print-layout.md) when arranging the pages and checking the export. Verify size, orientation, and number of sides. Read the formulas at print size and solve one representative problem from the sheet. In a chat-only environment, provide a copyable layout and identify the format delivered.
