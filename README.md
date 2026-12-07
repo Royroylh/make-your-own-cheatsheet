@@ -1,10 +1,10 @@
-# Math Reference Sheet
+# Make your Reference Sheet
 
 An AI agent skill for turning lecture notes, past papers, and marked assignments into a printable exam reference sheet for mathematics, statistics, or computer science. It uses the current exam rules to set the page budget and the course questions to decide which formulas, diagrams, and worked steps deserve space.
 
 ## Quick start
 
-1. Open this repository in a coding agent such as Codex or Claude Code and ask it to read [the skill instructions](skills/math-exam-cheat-sheet/SKILL.md). In a chat interface, attach that file and any relevant guides listed below.
+1. Open this repository in a coding agent such as Codex, Claude Code, DeepSeek Harness or Gemini Antigravity and ask it to read [the skill instructions](skills/math-exam-cheat-sheet/SKILL.md). In a chat interface, attach that file and any relevant guides listed below.
 2. Share the exam notice and the lecture materials you have. Past papers, tutorials, marking schemes, and your own annotated sheet help the agent identify the steps worth explaining.
 3. Tell the agent what you want to take into the exam. You can leave preferences undecided and answer the opening checklist selectively.
 
@@ -28,3 +28,15 @@ The skill instructions and guides are written in English. You can request the fi
 | [Exam intake](skills/math-exam-cheat-sheet/references/exam-intake.md) | Opening checklist, coverage checks, and an example request for missing material. |
 | [Worked examples](skills/math-exam-cheat-sheet/references/worked-examples.md) | Sample explanations, including a cache trace and a statistical derivation. |
 | [Print layout](skills/math-exam-cheat-sheet/references/print-layout.md) | Typography, diagrams, code formatting, and final print checks. |
+
+## To-do list
+| Further functions to be added | Description |
+| --- | --- |
+| mock test | prepare for the complete exam schedule| 
+| revision topic checklist | self-assessment and review, could help create cheatsheet for individual insufficient preparation |
+
+## Sample output cheatsheet
+
+Use complex roots and linear systems in mathematics as an example. It uses chinese as a second language to help user understanding the concepts.
+
+<img width="1144" height="660" alt="image" src="https://github.com/user-attachments/assets/6e865882-c836-4fc4-a8a5-fe61ae0d0f9b" />
